@@ -3,8 +3,8 @@ class Ideogram < Formula
 
   desc "Command-line client for the Ideogram API"
   homepage "https://developer.ideogram.ai"
-  url "https://files.pythonhosted.org/packages/0e/a6/e3a68ee9c3c350fa87674688e6fdd845659a381f815a0baf8b0ca49ad67d/ideogram_cli-0.1.82.tar.gz"
-  sha256 "c516cce8ceb633f51e10382161644819b016dde3b8fe7c4393d1d3619bcbc2b6"
+  url "https://files.pythonhosted.org/packages/96/dd/bc51a2af8fc67103e4cc1f68523cf432391615b5d8f09d2581f12c548517/ideogram_cli-0.1.125.tar.gz"
+  sha256 "27bde2e0f2759c7a6f6e893424c39b533e5f5616352a36c3e377305baaeeb740"
   license "Apache-2.0"
 
   livecheck do
@@ -37,8 +37,8 @@ class Ideogram < Formula
   end
 
   resource "httpx" do
-    url "https://files.pythonhosted.org/packages/b1/df/48c586a5fe32a0f01324ee087459e112ebb7224f646c0b5023f5e79e9956/httpx-0.28.1.tar.gz"
-    sha256 "75e98c5f16b0f35b567856f597f06ff2270a374470a5c2392242528e3e3e42fc"
+    url "https://files.pythonhosted.org/packages/9a/d5/b4d2c4d397b7c0222635cd069098f232fb5cba31f6749e77b339e263b52c/httpx-0.29.0.tar.gz"
+    sha256 "700928ee6c1f4213795e67c47eba8f8553639069fea89199f71d654e38edc593"
   end
 
   resource "idna" do
